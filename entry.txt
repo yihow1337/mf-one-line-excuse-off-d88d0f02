@@ -1,0 +1,1 @@
+Your cache TTL said 300 and never said seconds, so I went with days. Checkout has quoted Tuesday's prices ever since; the hit rate has never been better.

@@ -1,0 +1,13 @@
+# Build and run output
+output/
+/output
+*.pyc
+__pycache__/
+
+# Local scratch
+.venv/
+tmp/
+*.log
+
+# OS noise
+.DS_Store
